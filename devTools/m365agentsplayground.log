@@ -1,0 +1,58 @@
+debug Telemetry: agents-playground-cli/cliStart {"cleanProperties":{"isExec":"false","argv":"<REDACTED: user-file-path>,<REDACTED: user-file-path>,start"}}
+
+log Listening on 56150
+log Microsoft 365 Agents Playground is being launched for you to debug the app: http://localhost:56150
+debug started web socket client
+debug started web socket client
+log Waiting for connection of endpoint: http://127.0.0.1:3978/api/messages
+log waiting for 1 resources: http://127.0.0.1:3978/api/messages
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Conversation not found\\n    at 23683 (<REDACTED: user-file-path>:2:1246046)\\n    at __webpack_require__ (<REDACTED: user-file-path>:8:3085)\\n    at 91964 (<REDACTED: user-file-path>:5:1291387)\\n    at __webpack_require__ (<REDACTED: user-file-path>:8:3085)\\n    at 40862 (<REDACTED: user-file-path>:2:1779974)\\n    at __webpack_require__ (<REDACTED: user-file-path>:8:3085)\\n    at 87783 (<REDACTED: user-file-path>:5:1052783)\\n    at __webpack_require__ (<REDACTED: user-file-path>:8:3085)\\n    at <REDACTED: user-file-path>:8:3986\\n    at <REDACTED: user-file-path>:8:4036\"","message":"\"Conversation not found\"","code":"\"ConversationNotFound\""}}
+
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Conversation not found\\n    at ApiError.wrapError (<REDACTED: user-file-path>:2:1245612)\\n    at ConversationApiValidator.validateRequestConversationIdParams (<REDACTED: user-file-path>:2:1205439)\\n    at ConversationApiValidator.validateCreateMessageRequest (<REDACTED: user-file-path>:2:1201778)\\n    at createMessage (<REDACTED: user-file-path>:5:189741)\\n    at Layer.handleRequest (<REDACTED: user-file-path>:2:2461851)\\n    at next (<REDACTED: user-file-path>:2:1604952)\\n    at <REDACTED: user-file-path>:2:1467374\\n    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)\\n    at invokeCallback (<REDACTED: user-file-path>:2:2442874)\\n    at done (<REDACTED: user-file-path>:2:2442941)\"","message":"\"Conversation not found\"","code":"\"ConversationNotFound\"","statusCode":"404"}}
+
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Conversation not found\\n    at ApiError.wrapError (<REDACTED: user-file-path>:2:1245612)\\n    at ConversationApiValidator.validateRequestConversationIdParams (<REDACTED: user-file-path>:2:1205439)\\n    at ConversationApiValidator.validateCreateMessageRequest (<REDACTED: user-file-path>:2:1201778)\\n    at createMessage (<REDACTED: user-file-path>:5:189741)\\n    at Layer.handleRequest (<REDACTED: user-file-path>:2:2461851)\\n    at next (<REDACTED: user-file-path>:2:1604952)\\n    at <REDACTED: user-file-path>:2:1467374\\n    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)\\n    at invokeCallback (<REDACTED: user-file-path>:2:2442874)\\n    at done (<REDACTED: user-file-path>:2:2442941)\"","message":"\"Conversation not found\"","code":"\"ConversationNotFound\"","statusCode":"404"}}
+
+log wait-on(33924) Timed out waiting for: http://127.0.0.1:3978/api/messages; exiting with error
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Timed out waiting for: http:<REDACTED: user-file-path>:3978/api/messages\\n    at <REDACTED: user-file-path>:2:1483663\\n    at doInnerSub (<REDACTED: user-file-path>:2:2709785)\\n    at outerNext (<REDACTED: user-file-path>:2:2709637)\\n    at OperatorSubscriber._this._next (<REDACTED: user-file-path>:2:2825505)\\n    at Subscriber.next (<REDACTED: user-file-path>:5:999619)\\n    at AsyncAction.<anonymous> (<REDACTED: user-file-path>:5:1070049)\\n    at AsyncAction._execute (<REDACTED: user-file-path>:2:383936)\\n    at AsyncAction.execute (<REDACTED: user-file-path>:2:383709)\\n    at AsyncScheduler.flush (<REDACTED: user-file-path>:5:243755)\\n    at listOnTimeout (node:internal/timers:569:17)\"","message":"\"Timed out waiting for: http:<REDACTED: user-file-path>:3978/api/messages\""}}
+
+log Events recording disabled.
+debug Telemetry: agents-playground-server/eventsRecording {"cleanProperties":{"enabled":"false"}}
+
+debug Telemetry: agents-playground-server/getConfig {"cleanProperties":{"internalConfig":"{\"locale\":\"en-CA\",\"localTimezone\":\"Asia/Shanghai\",\"channelId\":\"msteams\",\"debugConfig\":{\"eventsRecordingEnabled\":false}}"}}
+
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: connect ECONNREFUSED 127.0.0.1:3978\\n    at exports.UserBotError (<REDACTED: user-file-path>:2:1246859)\\n    at InstallationUserBotAccessor.handleAxiosError (<REDACTED: user-file-path>:2:2220054)\\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\\n    at async InstallationUserBotAccessor.sendActivity (<REDACTED: user-file-path>:2:2219316)\\n    at async InstallationUserBotAccessor.sendInstallationUpdateActivity (<REDACTED: user-file-path>:2:2164350)\"","message":"\"connect ECONNREFUSED 127.0.0.1:3978\"","code":"\"UserBotError\""}}
+
+log InternalServiceError: connect ECONNREFUSED 127.0.0.1:3978
+    at exports.UserBotError (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:1246859)
+    at InstallationUserBotAccessor.handleAxiosError (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:2220054)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async InstallationUserBotAccessor.sendActivity (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:2219316)
+    at async InstallationUserBotAccessor.sendInstallationUpdateActivity (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:2164350) {
+  code: 'UserBotError',
+  innerHttpError: undefined
+}
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: connect ECONNREFUSED 127.0.0.1:3978\\n    at exports.UserBotError (<REDACTED: user-file-path>:2:1246859)\\n    at ConversationUpdateUserBotAccessor.handleAxiosError (<REDACTED: user-file-path>:2:2220054)\\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\\n    at async ConversationUpdateUserBotAccessor.sendActivity (<REDACTED: user-file-path>:2:2219316)\\n    at async ConversationUpdateUserBotAccessor.sendInstallationMemberAddedActivity (<REDACTED: user-file-path>:5:331196)\"","message":"\"connect ECONNREFUSED 127.0.0.1:3978\"","code":"\"UserBotError\""}}
+
+log InternalServiceError: connect ECONNREFUSED 127.0.0.1:3978
+    at exports.UserBotError (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:1246859)
+    at ConversationUpdateUserBotAccessor.handleAxiosError (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:2220054)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async ConversationUpdateUserBotAccessor.sendActivity (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:2:2219316)
+    at async ConversationUpdateUserBotAccessor.sendInstallationMemberAddedActivity (C:\Users\41878\.fx\bin\agentsPlayground\0.2.23\node_modules\@microsoft\m365agentsplayground\dist\index.js:5:331196) {
+  code: 'UserBotError',
+  innerHttpError: undefined
+}
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"396ee62b-933a-402c-aaf2-caf86c810a60","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug stopping web socket client
+debug stopping web socket client

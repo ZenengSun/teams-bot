@@ -1,0 +1,13 @@
+{
+    "python.defaultInterpreterPath": "C:\\teams_bot\\teams_bot2\\venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": false,
+    "debug.onTaskErrors": "abort",
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "/aad.*.json"
+            ],
+            "schema": {}
+        }
+    ]
+}
